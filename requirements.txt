@@ -1,0 +1,13 @@
+
+pytrends
+requests
+python-dotenv
+moviepy
+pillow
+nltk
+openai
+elevenlabs
+pyttsx3
+tqdm
+boto3
+sqlite-utils

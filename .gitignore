@@ -1,0 +1,77 @@
+# Environment variables (NEVER commit!)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+tmp/
+output/
+*.db
+*.db-journal
+analytics.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Ngrok
+ngrok.exe
+ngrok
+
+# Sensitive data
+*.key
+*.pem
+*.cert
+credentials.json
+secrets.json
+
+# Media files (optional - uncomment if you don't want to track generated videos)
+# output/*.mp4
+# output/*.jpg
+# output/*.png
+
+# Background music (if copyrighted)
+# assets/*.mp3
+# assets/*.wav
